@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320">
+<rect width="720" height="320" fill="#fdf6e3"/>
+<text x="36" y="42" font-family="Georgia,serif" font-size="22" fill="#1d3557">Orçamento — Portugal em março (exemplo)</text>
+<text x="36" y="66" font-family="Georgia,serif" font-size="14" fill="#555">10 dias · total R$ 8365.00 · R$ 836.50/dia</text>
+<text x="36" y="112" font-family="Georgia,serif" font-size="15" fill="#222">Transporte</text>
+<rect x="170" y="96" width="420" height="22" rx="3" fill="#1d3557"/>
+<text x="598" y="112" font-family="Georgia,serif" font-size="15" fill="#222">R$ 5570.00</text>
+<text x="36" y="160" font-family="Georgia,serif" font-size="15" fill="#222">Hospedagem</text>
+<rect x="170" y="144" width="137" height="22" rx="3" fill="#457b9d"/>
+<text x="315" y="160" font-family="Georgia,serif" font-size="15" fill="#222">R$ 1820.00</text>
+<text x="36" y="208" font-family="Georgia,serif" font-size="15" fill="#222">Atividades</text>
+<rect x="170" y="192" width="32" height="22" rx="3" fill="#e63946"/>
+<text x="210" y="208" font-family="Georgia,serif" font-size="15" fill="#222">R$ 425.00</text>
+<text x="36" y="256" font-family="Georgia,serif" font-size="15" fill="#222">Alimentação</text>
+<rect x="170" y="240" width="41" height="22" rx="3" fill="#f4a261"/>
+<text x="219" y="256" font-family="Georgia,serif" font-size="15" fill="#222">R$ 550.00</text>
+<text x="36" y="300" font-family="Georgia,serif" font-size="12" fill="#777">ARA 527 Viagens — valores digitados por você, sem preços ao vivo.</text>
+</svg>
