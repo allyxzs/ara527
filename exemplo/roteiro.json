@@ -1,0 +1,74 @@
+{
+  "titulo": "Portugal em março (exemplo)",
+  "inicio": "2027-03-10",
+  "fim": "2027-03-19",
+  "alimentacao_dia": 55,
+  "teto": 6500,
+  "documento": {
+    "tipo": "passaporte",
+    "validade": "2027-08-01"
+  },
+  "trechos": [
+    {
+      "data": "2027-03-10",
+      "de": "São Paulo",
+      "para": "Lisboa",
+      "meio": "voo",
+      "custo": 2800
+    },
+    {
+      "data": "2027-03-15",
+      "de": "Lisboa",
+      "para": "Porto",
+      "meio": "trem",
+      "custo": 120
+    },
+    {
+      "data": "2027-03-19",
+      "de": "Porto",
+      "para": "São Paulo",
+      "meio": "voo",
+      "custo": 2650
+    }
+  ],
+  "hospedagens": [
+    {
+      "cidade": "Lisboa",
+      "checkin": "2027-03-10",
+      "checkout": "2027-03-15",
+      "custo_noite": 220
+    },
+    {
+      "cidade": "Porto",
+      "checkin": "2027-03-15",
+      "checkout": "2027-03-19",
+      "custo_noite": 180
+    }
+  ],
+  "atividades": [
+    {
+      "data": "2027-03-11",
+      "hora": "10:00",
+      "nome": "Castelo de São Jorge",
+      "custo": 60
+    },
+    {
+      "data": "2027-03-12",
+      "hora": "09:30",
+      "nome": "Bate-volta a Sintra",
+      "custo": 140
+    },
+    {
+      "data": "2027-03-16",
+      "hora": "11:00",
+      "nome": "Livraria Lello",
+      "custo": 45
+    },
+    {
+      "data": "2027-03-17",
+      "hora": "15:00",
+      "nome": "Cruzeiro no Douro",
+      "custo": 180
+    }
+  ]
+}
